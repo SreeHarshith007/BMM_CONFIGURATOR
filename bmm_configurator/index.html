@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMM Configurator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+
+    <header class="top-header">
+        <div class="logo">
+            <img src="images/logo.png" alt="BMM Logo" class="logo-img">
+        </div>
+
+        <nav>
+            <a href="#">All Models</a>
+            <a href="#">Electric</a>
+            <a href="#">Visit Online Shop</a>
+            <a href="#">More BMM</a>
+        </nav>
+
+        <div class="header-icons">
+            <i class="fa-regular fa-user"></i>
+            <i class="fa-solid fa-cart-shopping"></i>
+            <i class="fa-regular fa-heart"></i>
+            <i class="fa-solid fa-location-dot"></i>
+        </div>
+    </header>
+
+    <div class="header-line"></div>
+
+    <section class="title-section">
+        <h1>BMM configurator</h1>
+
+        <select class="sort-box">
+            <option>Default</option>
+            <option>Price Low to High</option>
+            <option>Price High to Low</option>
+        </select>
+    </section>
+
+    <div class="main-container">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="filter-section">
+                <div class="filter-title">
+                    Categories
+                    <i class="fa-solid fa-angle-up"></i>
+                </div>
+
+                <div class="grid-buttons">
+                    <button>SUV</button>
+                    <button>Sedan</button>
+                    <button>Coupé</button>
+                    <button>Convertible</button>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <div class="filter-title">
+                    Drivetrain variants
+                    <i class="fa-solid fa-angle-up"></i>
+                </div>
+
+                <div class="grid-buttons">
+                    <button>100% Electric</button>
+                    <button>Plug-in Hybrid</button>
+                    <button>Petrol</button>
+                    <button>Diesel</button>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <div class="filter-title">
+                    BMM M
+                    <i class="fa-solid fa-angle-up"></i>
+                </div>
+
+                <button class="m-button">M</button>
+            </div>
+
+            <div class="filter-section">
+                <div class="filter-title">
+                    Price
+                    <i class="fa-solid fa-angle-up"></i>
+                </div>
+
+                <label>From</label>
+                <select>
+                    <option>₹45,80,000</option>
+                </select>
+
+                <label>Up to</label>
+                <select>
+                    <option>₹2,58,00,000</option>
+                </select>
+            </div>
+
+            <p class="reset">Reset all</p>
+
+        </aside>
+
+        <!-- CONTENT -->
+
+        <section class="content">
+
+            <div class="group-title">
+                Full electric (5)
+            </div>
+
+            <div class="car-grid">
+
+                <!-- 1 -->
+                <div class="car-card">
+                    <span class="badge">SUV</span>
+                    <span class="new">New</span>
+
+                    <h2>iX</h2>
+                    <p>Models</p>
+
+                    <img src="images/ix.png" alt="iX">
+
+                    <span class="fuel electric">Electric</span>
+
+                    <h3>From ₹13,95,000</h3>
+                </div>
+
+                <!-- 2 -->
+                <div class="car-card">
+                    <span class="badge">SUV</span>
+                    <span class="new">New</span>
+
+                    <h2>iX1 LWB</h2>
+                    <p>Models</p>
+
+                    <img src="images/ix1lwb.png" alt="iX1 LWB">
+
+                    <span class="fuel electric">Electric</span>
+
+                    <h3>From ₹51,40,000</h3>
+                </div>
+
+                <!-- 3 -->
+                <div class="car-card">
+                    <span class="badge">Sedan</span>
+
+                    <h2>i7</h2>
+                    <p>Models</p>
+
+                    <img src="images/i7.png" alt="i7">
+
+                    <span class="fuel electric">Electric</span>
+
+                    <h3>From ₹2,05,00,000</h3>
+                </div>
+
+                <!-- 4 -->
+                <div class="car-card">
+                    <span class="badge">Sedan</span>
+
+                    <h2>i5</h2>
+                    <p>M Model</p>
+
+                    <img src="images/i5.png" alt="i5">
+
+                    <span class="fuel electric">Electric</span>
+
+                    <h3>From ₹1,19,50,000</h3>
+                </div>
+
+                <!-- 5 -->
+                <div class="car-card">
+                    <span class="badge">Sedan</span>
+
+                    <h2>i7 M70</h2>
+                    <p>M Model</p>
+
+                    <img src="images/i7m70.png" alt="i7 M70">
+
+                    <span class="fuel electric">Electric</span>
+
+                    <h3>From ₹2,58,00,000</h3>
+                </div>
+
+            </div>
+
+            <!-- HYBRID -->
+
+            <div class="group-title">
+                Plug-in Hybrid (2)
+            </div>
+
+            <div class="car-grid">
+
+                <div class="car-card">
+                    <span class="badge">SUV</span>
+
+                    <h2>XM</h2>
+                    <p>Models</p>
+
+                    <img src="images/xm.png" alt="XM">
+
+                    <span class="fuel hybrid">Hybrid</span>
+
+                    <h3>From ₹2,60,00,000</h3>
+                </div>
+
+                <div class="car-card">
+                    <span class="badge">Sedan</span>
+
+                    <h2>M5</h2>
+                    <p>Models</p>
+
+                    <img src="images/m5.png" alt="M5">
+
+                    <span class="fuel hybrid">Hybrid</span>
+
+                    <h3>From ₹1,99,00,000</h3>
+                </div>
+
+            </div>
+                <!-- DIESEL -->
+
+            <div class="group-title">
+                Diesel (4)
+            </div>
+
+            <div class="car-grid">
+
+                <div class="car-card">
+                    <span class="badge">SUV</span>
+
+                    <h2>X5</h2>
+                    <p>Models</p>
+
+                    <img src="images/x5.png" alt="X5">
+
+                    <span class="fuel">Diesel</span>
+
+                    <h3>From ₹97,40,000</h3>
+                </div>
+
+                <div class="car-card">
+                    <span class="badge">SUV</span>
+
+                    <h2>X3</h2>
+                    <p>Models</p>
+
+                    <img src="images/x3.png" alt="X3">
+
+                    <span class="fuel">Diesel</span>
+
+                    <h3>From ₹75,00,000</h3>
+                </div>
+
+                <div class="car-card">
+                    <span class="badge">SUV</span>
+
+                    <h2>X1</h2>
+                    <p>Models</p>
+
+                    <img src="images/x1.png" alt="X1">
+
+                    <span class="fuel">Diesel</span>
+
+                    <h3>From ₹52,90,000</h3>
+                </div>
+
+                <div class="car-card">
+                    <span class="badge">Sedan</span>
+
+                    <h2>3 LWB</h2>
+                    <p>Models</p>
+
+                    <img src="images/3lwb.png" alt="3 LWB">
+
+                    <span class="fuel">Diesel</span>
+
+                    <h3>From ₹63,50,000</h3>
+                </div>
+
+            </div>
+
+            <!-- PETROL -->
+
+            <div class="group-title">
+                Petrol (13)
+            </div>
+
+            <div class="car-grid">
+
+                <div class="car-card">
+                    <span class="badge">SUV</span>
+                    <h2>X5</h2>
+                    <p>Models</p>
+                    <img src="images/x5petrol.png" alt="X5">
+                    <span class="fuel">Petrol</span>
+                    <h3>From ₹95,40,000</h3>
+                </div>
+
+                <div class="car-card">
+                    <span class="badge">SUV</span>
+                    <h2>X3</h2>
+                    <p>Models</p>
+                    <img src="images/x3petrol.png" alt="X3">
+                    <span class="fuel">Petrol</span>
+                    <h3>From ₹75,00,000</h3>
+                </div>
+
+                <div class="car-card">
+                    <span class="badge">SUV</span>
+                    <h2>X1</h2>
+                    <p>Models</p>
+                    <img src="images/x1petrol.png" alt="X1">
+                    <span class="fuel">Petrol</span>
+                    <h3>From ₹50,90,000</h3>
+                </div>
+
+                <div class="car-card">
+                    <span class="badge">Coupé</span>
+                    <h2>M8</h2>
+                    <p>Models</p>
+                    <img src="images/m8.png" alt="M8">
+                    <span class="fuel">Petrol</span>
+                    <h3>From ₹2,38,40,000</h3>
+                </div>
+
+                <div class="car-card">
+                    <span class="badge">Sedan</span>
+                    <h2>5 LWB</h2>
+                    <p>Models</p>
+                    <img src="images/5lwb.png" alt="5 LWB">
+                    <span class="fuel">Petrol</span>
+                    <h3>From ₹75,80,000</h3>
+                </div>
+
+                <div class="car-card">
+                    <span class="badge">Coupé</span>
+                    <h2>M4</h2>
+                    <p>M Models</p>
+                    <img src="images/m4.png" alt="M4">
+                    <span class="fuel">Petrol</span>
+                    <h3>From ₹1,58,00,000</h3>
+                </div>
+
+                <div class="car-card">
+                    <span class="badge">Coupé</span>
+                    <h2>M4 CS</h2>
+                    <p>M Model</p>
+                    <img src="images/m4cs.png" alt="M4 CS">
+                    <span class="fuel">Petrol</span>
+                    <h3>From ₹1,78,80,000</h3>
+                </div>
+
+                <div class="car-card">
+                    <span class="badge">Sedan</span>
+                    <h2>3 Series</h2>
+                    <p>M Models</p>
+                    <img src="images/3seriesm.png" alt="3 Series">
+                    <span class="fuel">Petrol</span>
+                    <h3>From ₹76,40,000</h3>
+                </div>
+
+                <div class="car-card">
+                    <span class="badge">Sedan</span>
+                    <h2>3 LWB</h2>
+                    <p>Models</p>
+                    <img src="images/3lwbpetrol.png" alt="3 LWB">
+                    <span class="fuel">Petrol</span>
+                    <h3>From ₹62,00,000</h3>
+                </div>
+
+                <div class="car-card">
+                    <span class="badge">Coupé</span>
+                    <h2>M2</h2>
+                    <p>Models</p>
+                    <img src="images/m2.png" alt="M2">
+                    <span class="fuel">Petrol</span>
+                    <h3>From ₹1,04,50,000</h3>
+                </div>
+
+                <div class="car-card">
+                    <span class="badge">Gran Coupé</span>
+                    <h2>2 Series</h2>
+                    <p>Models</p>
+                    <img src="images/2series.png" alt="2 Series">
+                    <span class="fuel">Petrol</span>
+                    <h3>From ₹45,80,000</h3>
+                </div>
+
+                <div class="car-card">
+                    <span class="badge">Roadster</span>
+                    <h2>Z4</h2>
+                    <p>M Model</p>
+                    <img src="images/z4.png" alt="Z4">
+                    <span class="fuel">Petrol</span>
+                    <h3>From ₹90,50,000</h3>
+                </div>
+
+                <div class="car-card">
+                    <span class="badge">Sedan</span>
+                    <h2>7 Series</h2>
+                    <p>Models</p>
+                    <img src="images/7series.png" alt="7 Series">
+                    <span class="fuel">Petrol</span>
+                    <h3>From ₹1,84,00,000</h3>
+                </div>
+
+            </div>
+
+        </section>
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-grid">
+
+            <div>
+                <h3>Contact & Info</h3>
+                <a href="#">Customer Support</a>
+                <a href="#">Online FAQ</a>
+                <a href="#">Accident Support</a>
+                <a href="#">Request Offer</a>
+            </div>
+
+            <div>
+                <h3>Assistance & Services</h3>
+                <a href="#">Book Service</a>
+                <a href="#">BMM App</a>
+                <a href="#">Connected Drive</a>
+                <a href="#">Warranties</a>
+            </div>
+
+            <div>
+                <h3>Models</h3>
+                <a href="#">BMM X Series</a>
+                <a href="#">BMM 7 Series</a>
+                <a href="#">BMM 5 Series</a>
+                <a href="#">BMM 3 Series</a>
+                <a href="#">BMM M Series</a>
+            </div>
+
+            <div>
+                <h3>Choose & Buy</h3>
+                <a href="#">Build Your Own</a>
+                <a href="#">New Cars Search</a>
+                <a href="#">Financial Services</a>
+                <a href="#">Book Test Drive</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © BMM AG 2025 | Legal Disclaimer | Privacy Policy |
+            Cookie Policy | Contact Us
+        </div>
+
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>  
